@@ -51,13 +51,16 @@ The report contains three pages:
 ## Dashboard Preview
 
 ### Page 1 – Workforce Overview
-![Workforce Overview](PAGE1.png)
+
+![Workforce Overview](PAGE-1.png)
 
 ### Page 2 – Employee Analysis
-![Employee Analysis](PAGE2.png)
+
+![Employee Analysis](PAGE-2.png)
 
 ### Page 3 – Salary Analysis
-![Salary Analysis](PAGE3.png)
+
+![Salary Analysis](PAGE-3.png)
 
 ## Learning Outcomes
 
