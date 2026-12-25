@@ -52,15 +52,15 @@ The report contains three pages:
 
 ### Page 1 – Workforce Overview
 
-![Workforce Overview](PAGE1.png)
+![Workforce Overview](PAGE 1)
 
 ### Page 2 – Employee Analysis
 
-![Employee Analysis](PAGE2.png)
+![Employee Analysis](PAGE 2)
 
 ### Page 3 – Salary Analysis
 
-![Salary Analysis](PAGE3.png)
+![Salary Analysis](PAGE 3)
 
 ## Learning Outcomes
 
